@@ -1,8 +1,8 @@
 {
   "name": "Trader Learning",
   "short_name": "Trader Learning",
-  "description": "Curso de trade: 16 módulos, replay com dados reais, calculadoras e glossário.",
-  "lang": "pt-BR",
+  "description": "Trading course: 16 modules, replay with real data, calculators and glossary.",
+  "lang": "en",
   "start_url": "./#inicio",
   "scope": "./",
   "display": "standalone",
