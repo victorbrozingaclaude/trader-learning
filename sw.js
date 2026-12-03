@@ -1,5 +1,5 @@
-// Trader Learning: guarda o app no aparelho para abrir sem internet. Versão 3375d74d44
-const CACHE = 'tl-3375d74d44';
+// Trader Learning: guarda o app no aparelho para abrir sem internet. Versão 267c058b45
+const CACHE = 'tl-267c058b45';
 const CORE = ["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png","apple-touch-icon.png"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
