@@ -321,7 +321,9 @@ html{background:var(--bg)}
   .tabbar svg{width:25px; height:25px}
   .tabbar .on{color:var(--accent)}
   body.menu-open{overflow:hidden}
-  body.menu-open nav.side{position:fixed; inset:0; z-index:30; height:auto; overflow:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+  /* align-self:stretch: a barra lateral tem align-self:start (desktop), que num elemento fixo faz a altura seguir o conteúdo
+     em vez da tela, e aí a lista não rola. Stretch + max-height prendem o menu à altura da tela. */
+  body.menu-open nav.side{position:fixed; inset:0; z-index:30; height:auto; align-self:stretch; justify-self:stretch; max-height:100vh; max-height:100dvh; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
     padding:calc(env(safe-area-inset-top,0px) + 14px) 16px calc(100px + env(safe-area-inset-bottom,0px))}
   body.menu-open nav.side .navlist{display:flex; flex-direction:column; overflow:visible; margin-top:16px; gap:2px}
   body.menu-open nav.side .navgrp{display:block}
